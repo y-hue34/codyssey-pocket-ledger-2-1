@@ -1,0 +1,3 @@
+date,type,category,amount,memo,tags
+2024-01-16,expense,transport,20000,버스 이용,"travel,commute"
+2024-01-17,income,salary,3000000,급여,monthly
