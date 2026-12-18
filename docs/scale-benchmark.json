@@ -1,0 +1,25 @@
+{
+  "python": "3.12.10",
+  "os": "Windows",
+  "records": 100000,
+  "file_bytes": 16488895,
+  "seed_seconds": 1.44,
+  "materialized": {
+    "seconds": 4.432,
+    "peak_python_bytes": 56057594,
+    "count": 100000,
+    "amount": 149950000
+  },
+  "streamed": {
+    "seconds": 3.916,
+    "peak_python_bytes": 240822,
+    "count": 100000,
+    "amount": 149950000
+  },
+  "limit_20": {
+    "seconds": 0.002,
+    "peak_python_bytes": 157297,
+    "count": 20,
+    "amount": 39790
+  }
+}
